@@ -11,6 +11,83 @@
 
 .reason-results{display:none;margin:28px auto 0;max-width:760px;text-align:center}.reason-results.visible{display:block;animation:fadeUp .65s ease both}.reason-heading{font:500 clamp(32px,5vw,48px) 'Cormorant Garamond',serif;color:#ffd0e8}.reason-heading i{color:var(--blue)}.reason-sub{color:var(--muted);font-size:13px;line-height:1.7}.reason-progress{display:flex;align-items:center;gap:14px;margin:25px 0 13px;color:var(--pink);font-size:11px;letter-spacing:.15em}.reason-track{height:3px;background:#253653;border-radius:9px;flex:1;overflow:hidden}.reason-track span{display:block;height:100%;width:2%;background:linear-gradient(90deg,var(--pink),var(--blue));transition:width .45s ease}.reason-slide{min-height:290px;padding:clamp(25px,5vw,48px);border:1px solid rgba(255,143,203,.36);border-radius:24px;background:radial-gradient(circle at 50% 0%,rgba(255,143,203,.15),transparent 48%),linear-gradient(145deg,rgba(29,32,69,.96),rgba(7,23,48,.98));box-shadow:0 20px 70px #0005;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;overflow:hidden}.reason-slide.reason-in{animation:slideReveal .48s cubic-bezier(.2,.75,.25,1) both}.reason-slide:before,.reason-slide:after{content:'✦';position:absolute;color:#83c7ff55;font-size:30px}.reason-slide:before{left:24px;top:20px}.reason-slide:after{right:24px;bottom:18px}.reason-heart{font-size:38px;color:var(--pink);text-shadow:0 0 24px #ff8fcb77;animation:heartBeat 1.8s ease-in-out infinite}.reason-number{font-size:10px;letter-spacing:.32em;color:var(--blue);margin:13px 0 8px}.reason-slide p{font:500 clamp(25px,4vw,37px)/1.42 'Cormorant Garamond',serif;color:#fff0f8;max-width:590px;margin:0}.reason-sparkle{font-size:9px;letter-spacing:.18em;color:#91bde9;margin-top:24px;text-transform:uppercase}.reason-controls{display:flex;justify-content:center;gap:12px;margin-top:18px}.secondary-action{background:transparent;border-color:#78aee966;color:#b9d9fa}.action:disabled{opacity:.35;cursor:not-allowed}.hug-station{margin-top:30px;padding:34px 22px;text-align:center;border:1px solid rgba(255,143,203,.25);border-radius:24px;background:radial-gradient(ellipse at 50% 0%,rgba(255,143,203,.12),transparent 58%),linear-gradient(140deg,#101d3c,#09152d)}.hug-orbit{width:180px;height:180px;border:1px solid #8bbef533;border-radius:50%;margin:0 auto 20px;position:relative;display:grid;place-items:center;box-shadow:0 0 45px #83c7ff12}.hug-orbit:before,.hug-orbit:after{content:'';position:absolute;border:1px solid #ff8fcb33;border-radius:50%;inset:15px;transform:rotate(35deg) scaleX(1.35)}.hug-orbit:after{transform:rotate(-35deg) scaleX(1.35)}.hug-heart{font-size:76px;color:var(--pink);z-index:1;text-shadow:0 0 28px #ff8fcb88;transition:transform .35s}.hug-heart.hugged{animation:bigHug .8s ease}.hug-moon{position:absolute;top:14px;left:25px;color:var(--blue);font-size:24px}.hug-star{position:absolute;right:22px;bottom:23px;color:#b9ddff}.hug-message{font:500 27px 'Cormorant Garamond',serif;color:#f8dced;min-height:48px;margin:8px 0 18px}.hug-counter{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:#89add6;margin-top:14px}@keyframes slideReveal{from{opacity:0;transform:translateX(22px) scale(.985);filter:blur(4px)}to{opacity:1;transform:translateX(0) scale(1);filter:blur(0)}}@keyframes fadeUp{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}@keyframes heartBeat{50%{transform:scale(1.16)}}@keyframes bigHug{0%{transform:scale(1)}35%{transform:scale(1.5) rotate(-8deg)}70%{transform:scale(.9) rotate(8deg)}100%{transform:scale(1)}}
 @media(max-width:600px){.reason-controls{gap:7px}.reason-controls .action{padding:11px 13px;font-size:9px}.reason-slide{min-height:310px}.topbar nav a:nth-child(n+4){display:none}}
+
+/* PRAYUVERSE — vibrant midnight colour pass */
+:root{
+ --bg:#080b22;--panel:#151b42;--panel2:#202957;
+ --blue:#76d7ff;--cyan:#9df5ff;--pink:#ff78c8;--pinksoft:#ffd0ec;
+ --purple:#b69aff;--gold:#ffd78a;--mint:#9ff2d1;
+ --muted:#bac5e8;--white:#fff7ff;--line:rgba(173,164,255,.27)
+}
+body{
+ background:
+  radial-gradient(ellipse at 12% 8%,rgba(255,89,184,.22),transparent 32%),
+  radial-gradient(ellipse at 88% 18%,rgba(74,173,255,.22),transparent 34%),
+  radial-gradient(ellipse at 52% 58%,rgba(145,91,255,.13),transparent 42%),
+  linear-gradient(145deg,#090b25 0%,#101638 48%,#080d25 100%);
+}
+body:before{opacity:.72;background-image:
+ radial-gradient(2px 2px at 8% 18%,#fff 99%,transparent),
+ radial-gradient(2px 2px at 22% 70%,#ffb9e3 99%,transparent),
+ radial-gradient(1.5px 1.5px at 44% 32%,#b9eaff 99%,transparent),
+ radial-gradient(2px 2px at 69% 14%,#fff0b8 99%,transparent),
+ radial-gradient(1.5px 1.5px at 83% 65%,#c8b6ff 99%,transparent),
+ radial-gradient(2px 2px at 94% 28%,#fff 99%,transparent);
+ background-size:270px 230px}
+.topbar{background:rgba(7,10,31,.78);border-bottom:1px solid rgba(255,155,219,.25);box-shadow:0 8px 35px #02051655}
+.brand{color:var(--pink);text-shadow:0 0 18px #ff78c877}
+.topbar nav a:hover{color:var(--pink)}
+.orb{background:radial-gradient(circle at 35% 35%,rgba(255,115,203,.32),rgba(75,163,255,.2) 38%,rgba(151,112,255,.12) 58%,transparent 72%);filter:blur(5px)}
+.eyebrow,.kicker{color:var(--gold)}
+h1{
+ background:linear-gradient(100deg,#fff4fb 5%,#ff9bd6 34%,#a9dfff 68%,#c5adff 94%);
+ -webkit-background-clip:text;background-clip:text;color:transparent;
+ text-shadow:0 0 55px rgba(255,117,200,.17),0 0 65px rgba(91,181,255,.17)
+}
+.hero p{color:#d1d9f4}
+.glowline{background:linear-gradient(90deg,transparent,var(--pink),var(--blue),var(--purple),transparent);height:2px;box-shadow:0 0 16px #ff8bce66}
+.pill{border-color:#ff9bd677;background:linear-gradient(100deg,#ff78c822,#69caff22,#b69aff22);box-shadow:0 0 25px #ff78c81a}
+.section{position:relative}
+.section:nth-of-type(odd):before{content:"";position:absolute;inset:35px 0 15px;border-radius:32px;background:linear-gradient(115deg,rgba(255,120,200,.045),rgba(92,188,255,.045),rgba(182,154,255,.045));border:1px solid rgba(174,164,255,.08);pointer-events:none;z-index:-1}
+h2{background:linear-gradient(100deg,#fff5fb,#ffabd9 43%,#9edfff 85%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub,.letter-intro{color:#c0cbea}
+.counter-wrap{border:1px solid rgba(255,145,211,.35);background:linear-gradient(125deg,rgba(75,48,108,.58),rgba(18,55,99,.7),rgba(14,24,62,.86));box-shadow:0 22px 80px #04081788,0 0 35px #ff78c811}
+.timebox{border-right-color:rgba(174,164,255,.25)}
+.num{background:linear-gradient(180deg,#fff5fb,#ffabd9 48%,#9edfff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.unit{color:#a9dfff}
+.since{color:#c5b9e8}
+.card{border-color:rgba(151,178,255,.27);background:linear-gradient(145deg,rgba(65,48,105,.52),rgba(15,48,83,.76),rgba(8,19,48,.9));box-shadow:0 15px 40px #02061744;transition:transform .3s,border-color .3s,box-shadow .3s}
+.card:hover{transform:translateY(-6px);border-color:#ff9bd6aa;box-shadow:0 18px 48px #ff78c81b}
+.card .symbol{color:var(--gold);text-shadow:0 0 16px #ffd78a66}
+.card h3{color:#ffe3f3}
+.nick{border-color:rgba(255,143,203,.4);background:linear-gradient(145deg,rgba(104,49,105,.62),rgba(25,67,111,.76),rgba(37,37,91,.72));box-shadow:inset 0 1px #ffffff12,0 8px 22px #02061744}
+.nick:nth-child(3n+1){border-color:#ff9bd677}
+.nick:nth-child(3n+2){border-color:#8bdcff77}
+.nick:nth-child(3n){border-color:#c0a4ff77}
+.nick.is-kept{border-color:var(--pink);background:linear-gradient(145deg,#a33e83aa,#275b91cc);box-shadow:0 0 28px #ff78c855,inset 0 0 16px #ffb5df22}
+.nick .nick-heart{color:#9bc8f5}
+.nick.is-kept .nick-heart{color:#ff9bd6}
+.gallery .photo{border:1px solid rgba(255,161,220,.38);background:linear-gradient(135deg,#42295d,#164b76,#1d2456);box-shadow:0 14px 36px #02061766;transition:transform .3s,box-shadow .3s}
+.gallery .photo:hover{transform:translateY(-5px) rotate(-.5deg);box-shadow:0 18px 42px #ff78c82b}
+.photo span{background:linear-gradient(100deg,rgba(62,25,66,.86),rgba(10,35,68,.86));color:#fff1fa;border:1px solid #ffffff22}
+.gamebox{border-color:rgba(255,143,203,.35);background:linear-gradient(130deg,rgba(83,42,100,.52),rgba(18,60,99,.72),rgba(12,20,57,.92));box-shadow:0 20px 55px #02061766}
+.heartfield{background:radial-gradient(ellipse at 25% 20%,#6b356c88,transparent 55%),radial-gradient(ellipse at 75% 70%,#176b9a88,transparent 55%),linear-gradient(135deg,#171c48,#101e43);border:1px solid #a7b9ff33}
+.heart{color:#ff8fcf;text-shadow:0 0 16px #ff78c8;filter:drop-shadow(0 0 12px #ff78c8)}
+.action{border:1px solid #ffb0df88;background:linear-gradient(105deg,#b94791,#5c65bb,#2379a5);box-shadow:0 8px 24px #05091f77;color:white}
+.action:hover{filter:brightness(1.2);box-shadow:0 10px 32px #ff78c844;transform:translateY(-1px)}
+.reason-item{border-color:#ff9bd655;background:linear-gradient(130deg,#4b2858,#1a4771,#202653);box-shadow:0 8px 22px #02061744}
+.reason-item b{color:#ffd78a}
+.letter-page{border-color:#a9baff44;background:linear-gradient(145deg,rgba(79,47,102,.48),rgba(20,55,93,.78),rgba(8,17,44,.96));box-shadow:0 20px 60px #0005,0 0 35px #9e8cff0d}
+.page-no{color:var(--gold)}
+.letter-page h3{color:#ffb9df}
+.letter-page p{color:#e0e8ff}
+.sign{color:#ffaddd!important}
+.cake{filter:drop-shadow(0 0 18px #ff8fcf77) drop-shadow(0 0 28px #75d8ff55)}
+.modalbox{border-color:#ff9bd677;background:linear-gradient(145deg,#38234f,#142e55,#0b1534);box-shadow:0 20px 100px #000,0 0 45px #ff78c822}
+.modalbox h3{color:#ffb5df}
+.footer{color:#9caed7}
+@media(max-width:700px){.section:nth-of-type(odd):before{inset:20px 0 10px}}
+
 </style></head>
 <body>
 <header class="topbar"><div class="brand">✦ PRAYUVERSE</div><nav><a href="#time">Our time</a><a href="#universe">Her universe</a><a href="#memories">Memories</a><a href="#surprise">50 reasons</a><a href="#pockethug">A hug</a><a href="#letter">The letter</a></nav><div class="clock" id="liveClock">Loading time…</div></header>
